@@ -13,6 +13,7 @@ _Note: The course recommends v3.4.7 since v4.0 was still fairly new when the cou
 3. Copy the smart contracts to the `contracts` directory
 4. Copy the test files to the `test` directory
 5. Copy the Truffle deployment file to the `migrations` directory
+6. Run TestRPC (Ethereum test client) by executing the `testrpc `command in a console
 6. Compile the smart contracts and run a specific set of tests:  
 `Truffle test test/<test file name>`  
 For example:  
